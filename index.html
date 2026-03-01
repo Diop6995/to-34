@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Thick Diop | Développeur Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <!-- Flèche retour en haut -->
+  <div id="scrollTopBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+  <div class="stars"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="#">MMD</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- home -->
+  <header>
+    <div class="logo">AAS</div>
+    <div class="menu">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+
+
+    <div class="hero-text">
+      <h2>Bonjour, je suis</h2>
+      <h1>Mouhamadou Moustapha Diop</h1>
+      <h3>Étudiant en Développement Web & Mobile</h3>
+      <p>Développeur web en devenir, animé par la passion du code et l’envie constante d’apprendre, je transforme les
+        idées en expériences digitales innovantes.</p>
+
+      <div class="buttons">
+        <a href="#contact" class="btn-primary">
+          <i class="fa-solid fa-envelope"></i> Me contacter
+        </a>
+
+        <a href="#projects" class="btn-outline">
+          <i class="fa-solid fa-folder"></i> Mes projets
+        </a>
+      </div>
+
+      <div class="socials">
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-github"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="WhatsApp Image 2026-02-23 at 21.59.51.jpeg" alt="Profil">
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-md-6  hero-image">
+        <img src="WhatsApp Image 2026-03-01 at 00.02.43.jpeg" alt="Profil">
+      </div>
+      <div class="col-md-6">
+        <h2 class="fw-bold">À propos de moi</h2>
+        <p>
+          Développeur passionné spécialisé en création de sites modernes, responsives et dynamiques.
+          Expérience en e-commerce, intégration WhatsApp, et déploiement GitHub.
+        </p>
+        <ul>
+          <li>✔ Création de sites e-commerce</li>
+          <li>✔ Intégration WhatsApp</li>
+          <li>✔ Responsive Design</li>
+          <li>✔ WordPress</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS PREMIUM -->
+  <section id="skills" class="py-5 bg-black text-white">
+    <div class="container">
+      <h2 class="text-center text-warning mb-5">Compétences Techniques</h2>
+
+      <div class="row">
+
+        <!-- FRONTEND -->
+        <div class="col-md-6">
+          <h4 class="mb-4 text-warning">Frontend</h4>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-html5 text-warning"></i> HTML</span>
+              <span class="counter" data-target="95">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-warning" data-width="95"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-css3-alt text-info"></i> CSS / Bootstrap</span>
+              <span class="counter" data-target="90">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-info" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-js text-success"></i> JavaScript</span>
+              <span class="counter" data-target="70">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-success" data-width="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CMS & TOOLS -->
+        <div class="col-md-6">
+          <h4 class="mb-4 text-warning">CMS & Outils</h4>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-wordpress text-primary"></i> WordPress</span>
+              <span class="counter" data-target="80">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-primary" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fab fa-github text-light"></i> GitHub</span>
+              <span class="counter" data-target="85">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-light" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill mb-4">
+            <div class="d-flex justify-content-between">
+              <span><i class="fas fa-database text-danger"></i> MySQL</span>
+              <span class="counter" data-target="10">0%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-danger" data-width="75"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="container my-5">
+    <h2 class="text-center text-warning mb-4">Mes Projets</h2>
+
+    <!-- BOUTONS FILTRE -->
+    <div class="text-center mb-4">
+      <button class="btn btn-warning m-1 filter-btn" data-filter="all">Tous</button>
+      <button class="btn btn-outline-warning m-1 filter-btn" data-filter="html">HTML</button>
+      <button class="btn btn-outline-warning m-1 filter-btn" data-filter="js">JavaScript</button>
+      <button class="btn btn-outline-warning m-1 filter-btn" data-filter="wp">WordPress</button>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- PROJET 1 -->
+      <div class="col-md-4 project-item html">
+        <div class="card project-card shadow-lg">
+          <img src="istockphoto-1863894278-1024x1024.jpg" class="card-img-top" alt="Projet E-commerce">
+          <div class="card-body text-center">
+            <h5 class="text-white">Site E-commerce</h5>
+            <p class="text-white">Panier dynamique + validation WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJET 2 -->
+      <div class="col-md-4 project-item js">
+        <div class="card project-card shadow-lg">
+          <img src="rswebsols-netflix-5945225_1920.jpg" class="card-img-top" alt="Projet Streaming">
+          <div class="card-body text-center">
+            <h5 class="text-white"> Plateforme Streaming</h5>
+            <p class="text-white">Authentification Google + vidéos dynamiques.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJET 3 -->
+      <div class="col-md-4 project-item wp">
+        <div class="card project-card shadow-lg">
+          <img src="doki7-wordpress-581849_1920.jpg" class="card-img-top" alt="Projet WordPress">
+          <div class="card-body text-center">
+            <h5 class="text-white">Site WordPress</h5>
+            <p class="text-white">Site vitrine responsive professionnel.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contactez-moi</h2>
+
+    <div class="contact-container">
+
+      <div class="contact-cards">
+        <div class="card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Adres PRO </h3>
+          <a href="Ma localisation - Boudiouck, Saint-Louis
+
+Boudiouck, Saint-Louis, Sénégal
+https://www.google.com/maps/place/?q=place_id:ChIJrf1wtgBRlQ4RGtt8pE3FOJs" class="btn btn-primary">ADRE</a>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Email PRO</h3>
+          <a href="mailto:thickdiop6@gmail.com" class="btn btn-primary">Mail </a>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-phone"></i>
+          <h3>Phone </h3>
+          <a href="https://wa.me/221782453513" class="btn btn-primary">Tel</a>
+        </div>
+      </div>
+  </section>
+
+  <footer class="footer">
+  <div class="footer-container">
+
+    <h2 class="footer-logo">Mouhamadou Moustapha Diop</h2>
+    <p class="footer-tagline">Développeur Web • Création d'expériences digitales modernes</p>
+
+    <div class="footer-socials">
+      <a href="https://github.com/diop6995" target="_blank">GitHub</a>
+      <a href="https://wa.me/221782453513">WhatsApp</a>
+      <a href="mailto:thickdiop6@gmail.com">Email</a>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <p class="footer-copy">
+      © 2026 Mouhamadou Moustapha Diop. Tous droits réservés.
+    </p>
+
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
